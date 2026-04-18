@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d9589a90-8d0f-4c0c-9f55-0067ba71c2e5" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/backend/data/orders.json" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/backend/data/orders.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/backend/routes/orders.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/backend/routes/orders.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/_metadata.json" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/_metadata.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/axios.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/axios.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/axios.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/axios.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/chunk-WUR7D6NS.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/chunk-WUR7D6NS.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/chunk-YF4B4G2L.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/chunk-YF4B4G2L.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react-dom.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react-dom.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react-dom_client.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react-dom_client.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react-dom_client.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react-dom_client.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react-router-dom.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react-router-dom.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react-router-dom.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react-router-dom.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react_jsx-dev-runtime.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react_jsx-dev-runtime.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react_jsx-dev-runtime.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react_jsx-dev-runtime.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react_jsx-runtime.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react_jsx-runtime.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react_jsx-runtime.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/.vite/deps/react_jsx-runtime.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/@esbuild/win32-x64/esbuild.exe" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/@esbuild/win32-x64/esbuild.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/@esbuild/win32-x64/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/@esbuild/win32-x64/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/esbuild/bin/esbuild" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/esbuild/bin/esbuild" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/esbuild/lib/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/esbuild/lib/main.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/esbuild/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/esbuild/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/LICENSE.md" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/LICENSE.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/bin/openChrome.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/bin/vite.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/bin/vite.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/client/client.mjs" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/client/client.mjs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/client/env.mjs" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/client/env.mjs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/build.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/build2.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/chunk.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/config2.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/dist.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/lib.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/logger.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/moduleRunnerTransport.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/optimizer.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/postcss-import.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/preview.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/chunks/server.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/cli.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/cli.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/index.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/index.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/module-runner.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/module-runner.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/module-runner.js" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/dist/node/module-runner.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/types/customEvent.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/types/customEvent.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/types/importGlob.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/types/importGlob.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/types/importMeta.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/types/importMeta.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/types/internal/cssPreprocessorOptions.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/types/internal/cssPreprocessorOptions.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/types/internal/terserOptions.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/types/metadata.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/node_modules/vite/types/metadata.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/src/components/Footer.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/src/components/Footer.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/src/components/Header.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/src/components/Header.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/src/components/ProductCard.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/src/components/ProductCard.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/src/i18n/en.json" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/src/i18n/en.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/src/i18n/zh.json" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/src/i18n/zh.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/src/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/src/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/src/pages/CheckoutPage.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/src/pages/CheckoutPage.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/src/pages/HomePage.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/src/pages/HomePage.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/smoking-wholesale/frontend/src/pages/ProductsPage.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/smoking-wholesale/frontend/src/pages/ProductsPage.jsx" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/smoking-wholesale/frontend" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3CNIKKpUYTYH36gIFbG0n7jX08Q" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;D:\\20260412125324\\smoking-wholesale\\frontend\\node_modules\\typescript\\lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-PY-243.26053.29" />
+        <option value="bundled-python-sdk-b1dbf8ef85a6-4df51de95216-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-243.26053.29" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="d9589a90-8d0f-4c0c-9f55-0067ba71c2e5" name="更改" comment="" />
+      <created>1776219538716</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776219538716</updated>
+      <workItem from="1776219540209" duration="1682000" />
+      <workItem from="1776495719199" duration="102000" />
+      <workItem from="1776495844474" duration="27000" />
+      <workItem from="1776506257291" duration="1409000" />
+      <workItem from="1776507886616" duration="439000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+    <option name="exactExcludedFiles">
+      <list>
+        <option value="$PROJECT_DIR$/smoking-wholesale/frontend/vite.config.js" />
+        <option value="$PROJECT_DIR$/smoking-wholesale/frontend/src/api/index.js" />
+        <option value="$PROJECT_DIR$/smoking-wholesale/frontend/src/lib/utils.js" />
+      </list>
+    </option>
+  </component>
+</project>

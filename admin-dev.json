@@ -1,0 +1,11 @@
+[
+  {
+    "id": "msg-1775971977910-usd5yg",
+    "from": "team-lead",
+    "to": "@team",
+    "type": "broadcast",
+    "content": "Waiting for all agents to complete. Check status.",
+    "timestamp": "2026-04-12T05:32:57.910Z",
+    "read": true
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "name": "smoking-wholesale-build",
+  "leadAgentId": "6a44de4e1c4540919450617e9dc12903",
+  "workspacePath": "c:/Users/Administrator/WorkBuddy/20260412125324",
+  "createdAt": "2026-04-12T05:31:40.417Z",
+  "options": {
+    "workspacePath": "c:/Users/Administrator/WorkBuddy/20260412125324"
+  },
+  "members": [
+    {
+      "memberId": "team-lead@smoking-wholesale-build",
+      "name": "team-lead",
+      "role": "Team Lead - coordinates the team and interacts with the user"
+    },
+    {
+      "memberId": "backend-dev@smoking-wholesale-build",
+      "name": "backend-dev",
+      "role": "Backend server + APIs"
+    },
+    {
+      "memberId": "frontend-dev@smoking-wholesale-build",
+      "name": "frontend-dev",
+      "role": "Frontend shopping site"
+    },
+    {
+      "memberId": "admin-dev@smoking-wholesale-build",
+      "name": "admin-dev",
+      "role": "Admin dashboard"
+    },
+    {
+      "memberId": "vite-dev@smoking-wholesale-build",
+      "name": "vite-dev",
+      "role": "Frontend Vite + startup"
+    }
+  ]
+}
